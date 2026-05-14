@@ -1,0 +1,47 @@
+# --- Environment / Secrets ---
+.env
+.venv/
+env/
+venv/
+myenv/
+ENV/
+
+# --- Vector Database (ChromaDB) ---
+# We ignore the local database folder because it can get very large
+# and contains binary data that shouldn't be in version control.
+chroma_db/
+
+# --- Python ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+share/python-wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- OS / IDE ---
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# --- Local Data / Temp ---
+# Ignore the PDFs you use for testing
+*.pdf
+temp_files/
